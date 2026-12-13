@@ -1,5 +1,7 @@
 # ⌨️ Monster Clevo Keyboard Backlight Setup
 
+> 🐧 Using Ubuntu? → [monster-ubuntu-keyboard-backlight](https://github.com/oguzaybilir/monster-ubuntu-keyboard-backlight)
+
 Dil / Language: [English](README.md) | [Türkçe](README.tr.md)
 
 This tool is an automated configuration script designed to install and set up keyboard backlight drivers on **Monster Notebooks** (specifically Clevo-based Abra A5 series, etc.) running **Arch Linux** (specifically omarchy, in my case).
@@ -36,8 +38,8 @@ To run the installation script, open your terminal and follow these commands:
 
 ```bash
 # Clone the repository (or download the files)
-git clone https://github.com/oguzaybilir/monster-omarhy-keyboard-backlight.git
-cd monster-omarhy-keyboard-backlight
+git clone https://github.com/oguzaybilir/monster-omarchy-keyboard-backlight.git
+cd monster-omarchy-keyboard-backlight
 
 # Make the wrapper script executable
 chmod +x main.sh
